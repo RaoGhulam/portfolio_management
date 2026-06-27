@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Efficient Frontier App</title>
+    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+</head>
+<body>
+
+    <h2>Investment Form</h2>
+
+    <form id="investmentForm">
+
+        <h3>Select Companies (Tickers)</h3>
+
+        <label><input type="checkbox" name="tickers" value="AAPL"> AAPL</label><br>
+        <label><input type="checkbox" name="tickers" value="MSFT"> MSFT</label><br>
+        <label><input type="checkbox" name="tickers" value="GOOGL"> GOOGL</label><br>
+        <label><input type="checkbox" name="tickers" value="AMZN"> AMZN</label><br>
+        <label><input type="checkbox" name="tickers" value="NVDA"> NVDA</label><br>
+        <label><input type="checkbox" name="tickers" value="META"> META</label><br>
+        <label><input type="checkbox" name="tickers" value="TSLA"> TSLA</label><br>
+        <label><input type="checkbox" name="tickers" value="BRK.B"> BRK.B</label><br>
+        <label><input type="checkbox" name="tickers" value="V"> V</label><br>
+        <label><input type="checkbox" name="tickers" value="JNJ"> JNJ</label><br>
+        <label><input type="checkbox" name="tickers" value="WMT"> WMT</label><br>
+        <label><input type="checkbox" name="tickers" value="JPM"> JPM</label><br>
+        <label><input type="checkbox" name="tickers" value="PG"> PG</label><br>
+        <label><input type="checkbox" name="tickers" value="UNH"> UNH</label><br>
+        <label><input type="checkbox" name="tickers" value="HD"> HD</label><br>
+        <label><input type="checkbox" name="tickers" value="BAC"> BAC</label><br>
+        <label><input type="checkbox" name="tickers" value="XOM"> XOM</label><br>
+        <label><input type="checkbox" name="tickers" value="ORCL"> ORCL</label><br>
+        <label><input type="checkbox" name="tickers" value="COST"> COST</label><br>
+        <label><input type="checkbox" name="tickers" value="NFLX"> NFLX</label><br>
+
+        <hr>
+
+        <h3>Investment Details</h3>
+
+        <label>
+            Allow Short Selling:
+            <input type="checkbox" name="short_selling">
+        </label>
+
+        <br><br>
+
+        <button type="button" id="submitBtn">Generate Frontier</button>
+
+    </form>
+
+    <hr>
+
+    <div id="dashboard"></div>
+
+    <script src="/static/app.js"></script>
+
+</body>
+</html>
