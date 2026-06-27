@@ -1,6 +1,6 @@
 # Portfolio Management System
 
-![Demo Image](demo_image.png)
+![Demo Image](demo_image.PNG)
 
 This project is a web-based **Portfolio Management and Optimization Tool** built using **FastAPI** for the backend and **Plotly** for interactive visualizations.
 
